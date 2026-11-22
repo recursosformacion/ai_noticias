@@ -49,7 +49,7 @@ Ejecución local de la API:
 
 ```powershell
 $env:OSAP_NEWS_API_TOKEN = "osap-dev-news-token"
-python -m uvicorn app.api:app --host 127.0.0.1 --port 8400
+python -m uvicorn app.api:app --host 127.0.0.1 --port 8401
 ```
 
 ### Boletín por correo (histórico, no es la integración de OSAP)
@@ -70,7 +70,7 @@ Para verificar la instalación local de MariaDB, ejecutar `verificar_bbdd_osap_n
 - No publicar ni redistribuir artículos completos protegidos por derechos de autor.
 - Mantener separados recolección, clasificación y almacenamiento.
 - Diseñar el proveedor de IA como componente sustituible.
-- Reservar preferencias personales, integración con OSAP y boletines para fases posteriores.
+- Las preferencias y la identidad de usuario pertenecen a OSAP; este módulo solo expone la API interna de consulta. Los boletines siguen fuera de alcance.
 - No incorporar credenciales, claves API ni datos personales al repositorio.
 
 ## Tecnologías propuestas (no definitivas)
