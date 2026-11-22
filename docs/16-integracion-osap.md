@@ -95,13 +95,13 @@ autoridad de usuarios y comunicaciones es OSAP.
 
 ```bash
 $env:OSAP_NEWS_API_TOKEN = "osap-dev-news-token"
-python -m uvicorn app.api:app --host 127.0.0.1 --port 8400
+python -m uvicorn app.api:app --host 127.0.0.1 --port 8401
 ```
 
 `osap-api`:
 
 ```bash
-$env:OSAP_NEWS_API_BASE = "http://127.0.0.1:8400"
+$env:OSAP_NEWS_API_BASE = "http://127.0.0.1:8401"
 $env:OSAP_NEWS_API_TOKEN = "osap-dev-news-token"
 ```
 
